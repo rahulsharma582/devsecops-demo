@@ -38,6 +38,7 @@ jobs:
           scan-type: fs
           scan-ref: .
           severity: HIGH,CRITICAL
+          version: v0.77.0
           exit-code: '1'
 
       - name: Generate CycloneDX SBOM
@@ -51,6 +52,7 @@ jobs:
         with:
           image-ref: devsecops-demo:${{ github.sha }}
           severity: HIGH,CRITICAL
+          version: v0.77.0
           exit-code: '1'
 
       - name: Upload SBOM artifact
