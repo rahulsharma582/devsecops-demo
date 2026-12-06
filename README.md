@@ -76,3 +76,7 @@ This is a minimal demonstration service and pipeline. It is not a production API
 ## License
 
 See repository license information.
+
+## Image publishing
+
+The default push and pull-request workflow tests, scans, builds the image and publishes the CycloneDX SBOM artifact. GHCR publishing is a separate manual opt-in: run the workflow manually with `publish_image=true` after confirming the repository has package-write permission and the GHCR package is accessible to this repository.
